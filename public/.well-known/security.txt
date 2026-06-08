@@ -1,0 +1,4 @@
+Contact: mailto:andresvargas12001@gmail.com
+Expires: 2027-04-19T00:00:00.000Z
+Preferred-Languages: es, en
+Canonical: https://colmi.cl/.well-known/security.txt

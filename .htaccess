@@ -1,0 +1,4 @@
+# Block ALL direct web access to this directory (Laravel app code)
+# Only the public/ subdirectory should be web-accessible
+Order deny,allow
+Deny from all

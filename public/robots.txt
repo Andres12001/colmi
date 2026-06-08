@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /dashboard
+Disallow: /cvs
+Disallow: /analisis
+Disallow: /planes
+Disallow: /perfil
+Disallow: /tickets
+Disallow: /admin
+Disallow: /payment
+
+Sitemap: https://colmi.cl/sitemap.xml
